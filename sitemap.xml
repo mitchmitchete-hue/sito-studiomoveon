@@ -1,19 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://www.studiomoveon.it/</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>1.0</priority>
   </url>
-
   <url>
-    <loc>https://www.studiomoveon.it/contatti.html</loc>
+    <loc>https://www.studiomoveon.it/prestazioni.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/riabilitazioneortopedica.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/riabilitazionesportiva.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/riabilitazioneneurologica.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/chisono.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/curriculum.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/faq.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
-
+  <url>
+    <loc>https://www.studiomoveon.it/contatti.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/blog.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/articolo1.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/articolo3.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/articolo4.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/articolo5.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/articolo6.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/meteo_e_dolore.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.studiomoveon.it/dolore_non_passa_effetto_nocebo.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://www.studiomoveon.it/privacy.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.3</priority>
   </url>
-
 </urlset>
