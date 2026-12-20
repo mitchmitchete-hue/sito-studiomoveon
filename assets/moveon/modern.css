@@ -432,3 +432,19 @@ section.content4 .mbr-section-title::after {
 
 /* ---------- Fisioterapia a domicilio (prestazioni) ---------- */
 .mo-domicilio { padding: 56px 0 72px; }
+
+/* ---------- Sottopagine prestazioni (es. mal di schiena) ---------- */
+.mo-sub { padding: 120px 0 64px; }
+.mo-sub h1 { color: var(--mo-ink); font-weight: 800; font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 8px 0 14px; }
+.mo-sub h2 { color: var(--mo-ink); font-weight: 800; font-size: 1.35rem; margin: 36px 0 12px; }
+.mo-sub p, .mo-sub li { color: var(--mo-ink); line-height: 1.7; }
+.mo-sub ul { padding-left: 1.2rem; }
+.mo-sub li { margin-bottom: 8px; }
+.mo-sub .mo-sub-intro { font-size: 1.12rem; color: var(--mo-muted); }
+.mo-sub .mo-sub-author { margin-top: 32px; font-size: .92rem; color: var(--mo-muted); border-top: 1px solid var(--mo-line); padding-top: 16px; }
+.mo-crumbs { font-size: .9rem; color: var(--mo-muted); }
+.mo-crumbs a { color: var(--mo-brand-dark); }
+.mo-sub details { background: var(--mo-surface); border: 1px solid var(--mo-line); border-radius: 14px; padding: 16px 20px; margin-bottom: 10px; }
+.mo-sub summary { cursor: pointer; font-weight: 700; color: var(--mo-ink); }
+.mo-sub details[open] summary { margin-bottom: 8px; color: var(--mo-brand-dark); }
+.mo-sub .mo-faq-cta { margin-top: 28px; text-align: center; }
