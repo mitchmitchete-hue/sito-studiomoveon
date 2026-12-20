@@ -429,3 +429,6 @@ section.content4 .mbr-section-title::after {
 .mo-faq details[open] summary { margin-bottom: 10px; color: var(--mo-brand-dark); }
 .mo-faq details p { color: var(--mo-ink); margin: 0 0 8px; line-height: 1.65; }
 .mo-faq .mo-faq-cta { margin-top: 32px; text-align: center; }
+
+/* ---------- Fisioterapia a domicilio (prestazioni) ---------- */
+.mo-domicilio { padding: 56px 0 72px; }
