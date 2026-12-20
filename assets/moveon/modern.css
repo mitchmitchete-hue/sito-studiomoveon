@@ -448,3 +448,10 @@ section.content4 .mbr-section-title::after {
 .mo-sub summary { cursor: pointer; font-weight: 700; color: var(--mo-ink); }
 .mo-sub details[open] summary { margin-bottom: 8px; color: var(--mo-brand-dark); }
 .mo-sub .mo-faq-cta { margin-top: 28px; text-align: center; }
+
+/* Schede prestazioni cliccabili */
+.features-image .item-wrapper{position:relative}
+.features-image .mo-card-link{color:inherit;text-decoration:none}
+.features-image .mo-card-link::after{content:"";position:absolute;inset:0;z-index:1}
+.features-image .mo-card-more{display:inline-block;margin-top:.75rem;font-weight:600;color:var(--mo-brand-dark);text-decoration:none}
+.features-image .item-wrapper:hover .mo-card-more{text-decoration:underline}
