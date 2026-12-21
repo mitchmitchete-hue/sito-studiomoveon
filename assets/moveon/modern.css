@@ -487,3 +487,5 @@ section.content4 .mbr-section-title::after {
 .mo-sources h2 { margin-top: 0 !important; font-size: 1.1rem !important; }
 .mo-sources ol { padding-left: 1.2rem; margin: 0; }
 .mo-sources li { font-size: .92rem; color: var(--mo-muted); margin-bottom: 6px; overflow-wrap: anywhere; }
+
+section.content8 .mo-list-title { margin: 1.75rem 0 1rem; font-size: 1.1rem; color: var(--mo-brand-dark); }
