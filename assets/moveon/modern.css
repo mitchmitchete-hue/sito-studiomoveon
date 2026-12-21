@@ -342,7 +342,28 @@ section.content8 ul li { color: var(--mo-ink); }
 section.content8 ul li::before {
   background-color: var(--mo-brand) !important;
   color: #fff !important;
+  width: 30px !important;
+  height: 30px !important;
+  top: 0 !important;
+  left: -38px !important;
+  margin-top: -1px !important;
+  font-size: 15px !important;
 }
+section.content8 ul li { margin-bottom: 1.1rem; }
+section.content8 ul li a { font-weight: 600; }
+section.content8 ul:empty { display: none; }
+
+/* Pulsante "Torna a ..." */
+.mo-back {
+  display: inline-flex; align-items: center; gap: .35rem;
+  margin-bottom: 1rem; padding: .45rem 1rem;
+  border-radius: 999px; background: var(--mo-surface, #fff);
+  border: 1px solid var(--mo-line, #dfe5f0);
+  color: var(--mo-brand-dark) !important; font-weight: 600; font-size: .95rem;
+  text-decoration: none !important;
+}
+.mo-back:hover { background: var(--mo-accent); }
+.mo-back-bottom { margin-top: 1.5rem; }
 
 /* ---------- Curriculum / Privacy ---------- */
 section.content7 { padding-top: 9rem !important; }
