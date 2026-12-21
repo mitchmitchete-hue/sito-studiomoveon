@@ -476,3 +476,14 @@ section.content4 .mbr-section-title::after {
 .features-image .mo-card-link::after{content:"";position:absolute;inset:0;z-index:1}
 .features-image .mo-card-more{display:inline-block;margin-top:.75rem;font-weight:600;color:var(--mo-brand-dark);text-decoration:none}
 .features-image .item-wrapper:hover .mo-card-more{text-decoration:underline}
+
+/* Articoli del blog (modello .claude/skills/articolo-blog) */
+.mo-article-meta { font-size: .92rem; color: var(--mo-muted); margin: 0 0 18px; }
+.mo-article-hero { margin: 8px 0 28px; }
+.mo-article-hero img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 20px; box-shadow: var(--mo-shadow); display: block; }
+.mo-sub blockquote.mo-takeaway { background: var(--mo-surface); border: 1px solid var(--mo-line); border-left: 5px solid var(--mo-accent); border-radius: 14px; padding: 16px 20px; margin: 24px 0; }
+.mo-sub blockquote.mo-takeaway p { margin: 0; }
+.mo-sources { margin-top: 36px; padding: 18px 22px; background: var(--mo-surface); border: 1px solid var(--mo-line); border-radius: 14px; }
+.mo-sources h2 { margin-top: 0 !important; font-size: 1.1rem !important; }
+.mo-sources ol { padding-left: 1.2rem; margin: 0; }
+.mo-sources li { font-size: .92rem; color: var(--mo-muted); margin-bottom: 6px; overflow-wrap: anywhere; }
