@@ -82,7 +82,7 @@ Nome, indirizzo e telefono devono essere **uguali ovunque**: sito, Google Busine
    - Nella pagina-problema aggiungi il link al nuovo articolo nella sezione dei link in fondo.
    - Attenzione: nelle pagine più recenti la sezione si chiama `<h2>Approfondimenti</h2>`, non `<h2>Approfondimenti dal blog</h2>`.
    - Se trovi una delle due intestazioni, aggiungi lì il `<li>`. **Non creare una seconda sezione.**
-3. **Aggiorna `argomenti.md`.** Alcune righe indicano pagine generiche scritte prima che esistessero quelle specifiche. Usa quelle più precise:
+3. **Pagine da collegare in `argomenti.md`.** Già aggiornate il 21/12/2026 con le pagine specifiche (tabella qui sotto). Se in futuro nascono nuove pagine-problema, aggiorna allo stesso modo le righe interessate:
 
    | Riga | Pagina da usare |
    |---|---|
@@ -112,6 +112,8 @@ Nome, indirizzo e telefono devono essere **uguali ovunque**: sito, Google Busine
     - link completo all'articolo e pulsante "Scopri di più";
     - meglio se l'articolo punta anche alla pagina-problema;
     - circa 1 post al mese, o uno per ogni articolo.
+
+12. **Immagini degli articoli:** generate con Google AI Studio (Gemini) da `scripts/genera_immagine.py`. La chiave si chiama `GEMINI_API_KEY` e **non va mai scritta in un file del sito né nel repository** (è pubblico): sta nelle variabili d'ambiente dell'app Claude per questo progetto e, per l'agente settimanale, nei segreti dell'ambiente cloud.
 
 ## 5. Google Search Console (per il dottore)
 

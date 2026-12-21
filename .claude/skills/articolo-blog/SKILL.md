@@ -7,6 +7,8 @@ description: Scrive un nuovo articolo per il blog del sito di Studio MoveOn (fis
 
 Il sito è statico (HTML + CSS), pubblicato da Netlify a ogni push sul ramo `main` di GitHub. Tutti i percorsi qui sotto sono relativi alla cartella del sito.
 
+**Prima di iniziare leggi `.claude/MANUALE-SITO.md`**: dati dello studio, elenco delle pagine-problema da collegare e regole del dottore. Se il manuale e questo skill dicono cose diverse, vale il manuale.
+
 File di questo skill:
 - `argomenti.md`: elenco approvato degli argomenti, con stato e pagine del sito da collegare;
 - `modello-articolo.html`: il modello di pagina da cui partire, con segnaposto `{{...}}`;
@@ -53,6 +55,9 @@ Pubblico: pazienti e persone della zona, non colleghi. Obiettivo: far capire il 
 - Niente diagnosi a distanza né esercizi presentati come terapia valida per tutti: eventuali consigli pratici sono generali e accompagnati dall'invito alla valutazione.
 - Niente consigli su farmaci o esami: si rimanda al medico.
 - Ogni affermazione clinica importante deve poggiare sulle fonti del passo A.
+- Non dare consigli sulla "postura giusta per dormire": secondo il dottore non esiste una posizione migliore di un'altra.
+- La Tecarterapia va presentata sempre come supporto all'esercizio, mai come cura a sé.
+- La fisioterapia a domicilio si fa solo a Salsomaggiore Terme e Fidenza: non citare altre località. Non pubblicare mai orari (si riceve solo su appuntamento).
 - Le località (Tabiano, Salsomaggiore Terme, Fidenza) compaiono in modo naturale: nel titolo SEO o nella descrizione **e** nel paragrafo finale, non ripetute ovunque.
 
 ## Passo C: titoli, slug, metadati
@@ -70,7 +75,7 @@ Pubblico: pazienti e persone della zona, non colleghi. Obiettivo: far capire il 
 2. `{{CORPO}}`: le sezioni del testo in HTML semplice (`<h2>`, `<p>`, `<ul><li>`, `<strong>`), indentate come nel modello. Niente stili in linea, niente `<div>` di formattazione.
 3. `{{FONTI}}`: una voce per fonte, in stile Vancouver semplificato, con link:
    `<li>Autori (primi 3, poi "et al."). Titolo. Rivista o ente. Anno. <a href="URL" target="_blank" rel="noopener">URL leggibile</a></li>`
-4. Non modificare menu, footer, fogli di stile o script del modello.
+4. Non modificare menu, footer, fogli di stile o script del modello. Controlla solo che il link a `modern.css?v=...` abbia la stessa versione delle altre pagine del sito (es. `mal-di-schiena.html`); se è diversa, allinea sia la pagina sia `modello-articolo.html`. Non modificare `modern.css`: se servisse, va aumentata la versione in tutte le pagine (vedi manuale).
 
 ## Passo E: immagine
 
@@ -98,7 +103,7 @@ Pubblico: pazienti e persone della zona, non colleghi. Obiettivo: far capire il 
    ```
    Se nella meta description di `blog.html` mancano gli argomenti principali del blog, puoi aggiornarla (max 160 caratteri).
 2. **`sitemap.xml`**: aggiungi una voce `<url>` con `<loc>https://www.studiomoveon.it/<slug>.html</loc>` e `<lastmod>` uguale a `{{DATA_ISO}}`, nello stesso formato delle altre voci.
-3. **Pagine-problema collegate** (quelle indicate in `argomenti.md`): se hanno la sezione `<h2>Approfondimenti dal blog</h2>`, aggiungi un `<li>` con il link al nuovo articolo; se non ce l'hanno, aggiungila subito prima di `<p class="mo-sub-author">`, con lo stesso formato usato in `mal-di-schiena.html`.
+3. **Pagine-problema collegate** (quelle indicate in `argomenti.md`; se il manuale indica una pagina più specifica, usa quella): cerca la sezione dei link in fondo, che si chiama `<h2>Approfondimenti dal blog</h2>` oppure, nelle pagine più recenti, `<h2>Approfondimenti</h2>`. Se c'è una delle due, aggiungi lì un `<li>` con il link al nuovo articolo e **non creare una seconda sezione**. Solo se non c'è nessuna delle due, aggiungi `<h2>Approfondimenti dal blog</h2><ul>...</ul>` subito prima di `<p class="mo-sub-author">`, con lo stesso formato usato in `mal-di-schiena.html`.
 4. **`argomenti.md`**: aggiorna lo stato dell'argomento.
 
 ## Passo G: controllo
@@ -117,6 +122,7 @@ Prepara sempre questo riepilogo (in chat nella modalità interattiva, come descr
 3. **Esito del controllo** ed eventuali avvisi rimasti.
 4. **Immagine**: generata (con la descrizione usata) o segnaposto da sostituire.
 5. **Post per Google Business**, pronto da copiare: massimo 1500 caratteri, tono informativo, 3–5 frasi che riassumono il punto principale, un invito a leggere l'articolo con il link completo `https://www.studiomoveon.it/<slug>.html`, nessun hashtag, nessuna promessa, al massimo 1–2 emoji sobrie. Indica il numero di caratteri. Suggerisci di usare il pulsante "Scopri di più" con lo stesso link.
-6. Nella modalità settimanale, aggiungi in fondo: "Per pubblicare: aprire l'anteprima di Netlify qui sotto, rileggere l'articolo e, se va bene, premere **Merge pull request**. Per correzioni, scrivere un commento in questa pull request o chiederle a Claude."
+6. **Promemoria Search Console**: dopo la pubblicazione, in Google Search Console usare "Controlla URL" con `https://www.studiomoveon.it/<slug>.html` e poi "Richiedi indicizzazione".
+7. Nella modalità settimanale, aggiungi in fondo: "Per pubblicare: aprire l'anteprima di Netlify qui sotto, rileggere l'articolo e, se va bene, premere **Merge pull request**. Per correzioni, scrivere un commento in questa pull request o chiederle a Claude."
 
 Titolo della pull request: `Nuovo articolo: <titolo dell'articolo>`.
