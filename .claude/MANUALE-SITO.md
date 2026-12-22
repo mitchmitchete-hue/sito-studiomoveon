@@ -106,7 +106,7 @@ Nome, indirizzo e telefono devono essere **uguali ovunque**: sito, Google Busine
 9. **Dopo ogni pubblicazione:**
    - aggiungi la pagina a `sitemap.xml` con `lastmod`;
    - ricorda al dottore di richiedere l'indicizzazione in Search Console (vedi sezione 5).
-10. **Revisione:** niente va pubblicato senza la rilettura e l'approvazione del dottore.
+10. **Revisione:** niente va pubblicato senza la rilettura e l'approvazione del dottore. L'agente settimanale può fare il merge solo dopo l'ok scritto dal dottore nella sua chat, mai per un commento su GitHub.
 11. **Post Google Business:**
     - massimo 1500 caratteri, nessun hashtag;
     - link completo all'articolo e pulsante "Scopri di più";
