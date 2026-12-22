@@ -47,6 +47,9 @@ Nome, indirizzo e telefono devono essere **uguali ovunque**: sito, Google Busine
 - **CSS:** `assets/moveon/modern.css`. Il link nelle pagine ha un parametro di versione (`modern.css?v=...`). **Se modifichi il CSS, aumenta la versione in tutte le pagine**, altrimenti i browser continuano a usare quella vecchia.
 - **Recensioni Google:** non vengono mostrate sul sito, per scelta. Le risposte le pubblica il dottore. Nelle risposte non si citano mai dettagli clinici.
 - **Pubblicazione:** ogni push su `main` viene pubblicato da Netlify in circa un minuto.
+- **Crediti Netlify:** il piano gratuito dà 300 crediti al mese, condivisi tra tutti i siti del dottore, e ogni pubblicazione ne costa 15 (circa 20 al mese in tutto). Finiti i crediti, le pubblicazioni si fermano fino al ciclo successivo. Quindi:
+  - raggruppa le modifiche in **un solo push** su `main`;
+  - i push che toccano solo `.claude/` non vengono pubblicati (regola `ignore` in `netlify.toml`).
 
 ## 3. Pagine delle prestazioni (da collegare negli articoli)
 

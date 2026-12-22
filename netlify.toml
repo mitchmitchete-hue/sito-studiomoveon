@@ -1,0 +1,5 @@
+# Ogni pubblicazione su Netlify consuma crediti: se rispetto all'ultima
+# build sono cambiati solo i file interni in .claude/, non pubblicare.
+# Uscita 0 = salta, 1 = pubblica. In caso di dubbio o errore, pubblica.
+[build]
+  ignore = '''test -n "$CACHED_COMMIT_REF" && test "$CACHED_COMMIT_REF" != "$COMMIT_REF" && git diff --quiet "$CACHED_COMMIT_REF" "$COMMIT_REF" -- . ":(exclude).claude" || exit 1'''
