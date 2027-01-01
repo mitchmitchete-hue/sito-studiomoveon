@@ -15,7 +15,7 @@ Quando un argomento passa a `in revisione` o `pubblicato`, aggiorna questa tabel
 | 1 | Mal di schiena acuto: meglio il riposo o il movimento? | Schiena | mal-di-schiena.html | pubblicato (mal-di-schiena-acuto-riposo-movimento.html, 21/12/2026) |
 | 2 | Spalla dolorante: la tendinopatia della cuffia dei rotatori | Spalla | dolore-spalla.html | pubblicato (spalla-dolorante-cuffia-rotatori.html, 22/12/2026) |
 | 3 | Artrosi del ginocchio: perché l'esercizio è la prima cura | Ginocchio | dolore-ginocchio.html, protesi-anca-ginocchio.html | pubblicato (artrosi-ginocchio-esercizio.html, 31/12/2026) |
-| 4 | Dolore cronico: perché fa male anche quando il tessuto è guarito | Dolore cronico | dolore_non_passa_effetto_nocebo.html, mal-di-schiena.html | da fare |
+| 4 | Dolore cronico: perché fa male anche quando il tessuto è guarito | Dolore cronico | dolore_non_passa_effetto_nocebo.html, mal-di-schiena.html | pubblicato (dolore-cronico-tessuto-guarito.html, 01/01/2027) |
 | 5 | Distorsione di caviglia: perché non va sottovalutata | Sport | distorsione-caviglia-ginocchio.html | da fare |
 | 6 | TECAR terapia: cos'è e cosa dicono gli studi | Trattamenti | tecarterapia.html | da fare |
 | 7 | Sciatica: cos'è e come si affronta | Schiena | mal-di-schiena.html, articolo4.html | da fare |
