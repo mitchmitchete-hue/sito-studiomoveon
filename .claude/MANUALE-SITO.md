@@ -43,7 +43,7 @@ Nome, indirizzo e telefono devono essere **uguali ovunque**: sito, Google Busine
   - sfumatura dal giallo al blu nell'intestazione della home.
 - **Le tre schede di `prestazioni.html` sono cliccabili:** Sportiva, Ortopedica, Neurologica.
 - **Pagine per problema (22):** ogni voce delle liste delle prestazioni porta a una pagina dedicata. Ognuna ha il pulsante "← Torna a…" in alto e in fondo. Elenco nella sezione 3.
-- **`sitemap.xml`:** contiene tutte le pagine (39 indirizzi al 01/01/2027). È già registrata in Google Search Console.
+- **`sitemap.xml`:** contiene tutte le pagine (40 indirizzi al 01/01/2027). È già registrata in Google Search Console.
 - **CSS:** `assets/moveon/modern.css`. Il link nelle pagine ha un parametro di versione (`modern.css?v=...`). **Se modifichi il CSS, aumenta la versione in tutte le pagine**, altrimenti i browser continuano a usare quella vecchia.
 - **Revisione del 31/12/2026:**
   - ogni pagina principale e ogni articolo ha un solo titolo `<h1>`;
