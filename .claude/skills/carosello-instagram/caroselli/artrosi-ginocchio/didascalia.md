@@ -37,4 +37,4 @@ Illustrazione di un ginocchio con il titolo «Ginocchio "consumato": meglio non 
 ## Prima di pubblicare
 
 - Metti il link dell'articolo nella bio.
-- Dopo la pubblicazione aggiungi la riga in `post-pubblicati.md`.
+- Dopo la pubblicazione scrivi "pubblicato" all'agente: la riga in `post-pubblicati.md` la aggiunge lui.

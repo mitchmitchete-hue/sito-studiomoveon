@@ -1,6 +1,6 @@
 # Stile dei caroselli Instagram
 
-**Stato: bozza, da approvare dal Dott. Gatti.** Ricavata dai caroselli di febbraio-marzo 2026 (vedi `esempi/`). Lo stile viola del 2024-2025 non si usa più.
+**Stato: approvato in generale dal Dott. Gatti il 01/01/2027**, sul carosello `caroselli/artrosi-ginocchio/`, che è il modello da seguire. I post di febbraio-marzo 2026 sono in `esempi/`. Lo stile viola del 2024-2025 non si usa più.
 
 Valgono sempre le regole di `.claude/MANUALE-SITO.md` (sezione 4) e quelle su deontologia e pubblicità sanitaria di `.claude/skills/articolo-blog/SKILL.md`. In caso di dubbio vince il manuale.
 
@@ -10,13 +10,12 @@ Valgono sempre le regole di `.claude/MANUALE-SITO.md` (sezione 4) e quelle su de
 
 ## Colori
 - **Sfondo:** sfumatura verticale `#a5bda3` (alto) → `#80a3b7` (metà) → `#f2ece0` (basso).
-- **Accento:** arancio, circa `#e04f14`, solo per una o due parole del titolo e per un dettaglio dell'illustrazione.
-- **Testo:** scuro `#1b2540` (lo stesso del sito) per i paragrafi; bianco solo per i titoli grandi nella parte alta.
-- Nella parte bassa, che è chiara, il testo è **sempre scuro**.
+- **Accento:** arancio `#d2470f`, come riquadro dietro la parola chiave del titolo (testo bianco) e per un dettaglio dell'illustrazione.
+- **Testo:** scuro `#1b2540` (lo stesso del sito) per titoli e paragrafi.
 
 ## Caratteri
-- Titoli: Montserrat ExtraBold. Paragrafi: un solo carattere lineare, sempre lo stesso.
-- Mai più di due caratteri per carosello. Paragrafi di almeno 36 px.
+- Montserrat per tutto: ExtraBold nei titoli, Medium nei paragrafi.
+- Paragrafi di almeno 36 px; note almeno 32 px, fonti almeno 25 px.
 
 ## Struttura
 1. **Copertina:** una frase breve che incuriosisce, senza allarmare.

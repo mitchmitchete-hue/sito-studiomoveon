@@ -15,7 +15,7 @@
 - 40 pagine, tutte in `sitemap.xml`.
 - Lavori automatici:
   - blog: `.claude/skills/articolo-blog/` (argomenti e stato in `argomenti.md`);
-  - caroselli Instagram: `.claude/skills/carosello-instagram/` (stile ancora in bozza, da approvare).
+  - caroselli Instagram: `.claude/skills/carosello-instagram/` (stile approvato in generale il 01/01/2027; istruzioni in `SKILL.md`; due caroselli pronti e non ancora pubblicati: artrosi del ginocchio e dolore cronico; giro settimanale nel cloud ogni venerdì alle 12:30, mezz'ora dopo il blog, dall'08/01/2027: il primo giro è da verificare, comprese le immagini Gemini).
 
 ## 2. Da verificare subito
 

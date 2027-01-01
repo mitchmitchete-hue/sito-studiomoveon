@@ -23,3 +23,4 @@ b{font-weight:800}
 .chi{display:flex;align-items:center;gap:40px;margin-top:auto}
 .chi img{width:230px;height:230px;border-radius:50%;object-fit:cover;border:8px solid #fff}
 .chi div{font-size:34px;line-height:1.45}
+.foto{width:100%;max-height:560px;object-fit:cover;border-radius:36px;border:8px solid #fff}
