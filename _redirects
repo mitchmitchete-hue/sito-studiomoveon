@@ -1,7 +1,7 @@
-/trattamenti /prestazioni 301
-/booking /contatti 301
-/chi-sono-studio-moveon /chisono 301
-/chi-siamo /chisono 301
+/trattamenti /prestazioni.html 301
+/booking /contatti.html 301
+/chi-sono-studio-moveon /chisono.html 301
+/chi-siamo /chisono.html 301
 /articolo2.html /blog.html 301
-/articolo2 /blog 301
+/articolo2 /blog.html 301
 /.claude/*  /  301!

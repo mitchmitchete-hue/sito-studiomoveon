@@ -2,7 +2,7 @@
 
 Promemoria di cosa è stato fatto sul sito (SEO locale e visibilità nelle risposte delle AI) e regole da seguire per chi lavora sul sito, compreso l'agente che scrive gli articoli del blog e i post per Google Business (`.claude/skills/articolo-blog/`).
 
-Ultimo aggiornamento: 21/12/2026.
+Ultimo aggiornamento: 31/12/2026.
 
 Questa cartella `.claude/` **non è pubblica**: `_redirects` e `robots.txt` la escludono dal sito.
 
@@ -43,8 +43,16 @@ Nome, indirizzo e telefono devono essere **uguali ovunque**: sito, Google Busine
   - sfumatura dal giallo al blu nell'intestazione della home.
 - **Le tre schede di `prestazioni.html` sono cliccabili:** Sportiva, Ortopedica, Neurologica.
 - **Pagine per problema (22):** ogni voce delle liste delle prestazioni porta a una pagina dedicata. Ognuna ha il pulsante "← Torna a…" in alto e in fondo. Elenco nella sezione 3.
-- **`sitemap.xml`:** contiene tutte le pagine (36 indirizzi). È già registrata in Google Search Console.
+- **`sitemap.xml`:** contiene tutte le pagine (38 indirizzi al 31/12/2026). È già registrata in Google Search Console.
 - **CSS:** `assets/moveon/modern.css`. Il link nelle pagine ha un parametro di versione (`modern.css?v=...`). **Se modifichi il CSS, aumenta la versione in tutte le pagine**, altrimenti i browser continuano a usare quella vecchia.
+- **Revisione del 31/12/2026:**
+  - ogni pagina principale e ogni articolo ha un solo titolo `<h1>`;
+  - i 7 articoli più vecchi hanno `BlogPosting` e `BreadcrumbList`, firma con numero d'Albo e sezione "Approfondimenti" con link alle pagine-problema;
+  - `prestazioni.html#problemi`: elenco con link a tutte le pagine-problema. **Se nasce una nuova pagina-problema, aggiungila anche qui;**
+  - immagini pesanti di `blog.html` e `curriculum.html` convertite in WebP;
+  - nelle meta description **non usare virgolette doppie** (`"`): troncano il testo.
+- **Search Console, pagine non indicizzate (dicembre 2026):** "Pagina alternativa con tag canonical appropriato" e "Pagina con reindirizzamento" sono normali. Netlify risponde sia a `/pagina` sia a `/pagina.html` e il canonical indica quella con `.html`. Non serve chiedere la convalida.
+- **"OMT Studio Fisioterapico" (Via Romagnosi 16)** compare nelle ricerche ma non ha legami con lo studio. La scheda su MioDottore non è gestita dal dottore.
 - **Recensioni Google:** non vengono mostrate sul sito, per scelta. Le risposte le pubblica il dottore. Nelle risposte non si citano mai dettagli clinici.
 - **Pubblicazione:** ogni push su `main` viene pubblicato da Netlify in circa un minuto.
 - **Crediti Netlify:** il piano gratuito dà 300 crediti al mese, condivisi tra tutti i siti del dottore, e ogni pubblicazione ne costa 15 (circa 20 al mese in tutto). Finiti i crediti, le pubblicazioni si fermano fino al ciclo successivo. Quindi:
