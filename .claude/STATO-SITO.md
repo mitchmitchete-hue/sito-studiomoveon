@@ -17,21 +17,12 @@
   - blog: `.claude/skills/articolo-blog/` (argomenti e stato in `argomenti.md`);
   - caroselli Instagram: `.claude/skills/carosello-instagram/` (stile approvato in generale il 01/01/2027; istruzioni in `SKILL.md`; due caroselli pronti e non ancora pubblicati: artrosi del ginocchio e dolore cronico; giro settimanale nel cloud ogni venerdì alle 12:30, mezz'ora dopo il blog, dall'08/01/2027: il primo giro è da verificare, comprese le immagini Gemini).
 
-## 2. Da verificare subito
+## 2. Pubblicazione del 02/01/2027: fatta
 
-**La pubblicazione era in pausa.** Al 01/01/2027 tutto è su GitHub in `main`, ma online c'era ancora la versione vecchia: i crediti Netlify erano finiti. Il periodo di fatturazione andava dal 2 dicembre al 1° gennaio, quindi i crediti erano attesi il 02/01/2027.
-
-1. Controlla se risponde 200: `https://www.studiomoveon.it/artrosi-ginocchio-esercizio.html`
-2. Se dà 404, il dottore guarda in Netlify **Usage & billing** (crediti tornati?) e poi **Deploys → Trigger deploy**. Non fare push a vuoto: ogni pubblicazione costa 15 crediti su 300 al mese, condivisi tra tutti i suoi siti.
-3. Quando è online, il dottore chiede l'indicizzazione in Search Console per:
-   - `spalla-dolorante-cuffia-rotatori.html`
-   - `artrosi-ginocchio-esercizio.html`
-   - `dolore-cronico-tessuto-guarito.html`
-   - `prestazioni.html`, `meteo_e_dolore.html`, `articolo5.html`, `dolore_non_passa_effetto_nocebo.html`
-
-**02/01/2027:** i tre articoli davano ancora 404. L'ultimo commit su `main` conteneva `[skip netlify]`, che dice a Netlify di non pubblicare: fatto un nuovo push senza quella scritta per far partire la pubblicazione.
-
-Dopo la verifica, aggiorna questa sezione.
+- Tutte le 40 pagine rispondono 200, compresi i tre articoli nuovi.
+- **Attenzione:** se l'ultimo commit di un push contiene `[skip netlify]`, Netlify non pubblica nemmeno i commit precedenti. Il 02/01 è bastato un push senza quella scritta.
+- Ogni pubblicazione costa 15 crediti su 300 al mese, condivisi tra tutti i siti del dottore.
+- **Resta al dottore** chiedere l'indicizzazione in Search Console per: `spalla-dolorante-cuffia-rotatori.html`, `artrosi-ginocchio-esercizio.html`, `dolore-cronico-tessuto-guarito.html`, `prestazioni.html`, `meteo_e_dolore.html`, `articolo5.html`, `dolore_non_passa_effetto_nocebo.html`.
 
 ## 3. Cosa è stato fatto
 
