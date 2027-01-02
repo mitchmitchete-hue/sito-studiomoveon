@@ -1,6 +1,6 @@
 # Stato del sito Studio MoveOn
 
-**Aggiornato al 01/01/2027.** Da leggere all'inizio di ogni nuova chat, insieme a `MANUALE-SITO.md`.
+**Aggiornato al 02/01/2027.** Da leggere all'inizio di ogni nuova chat, insieme a `MANUALE-SITO.md`.
 
 - Questo file dice **a che punto siamo**: cosa è fatto, cosa è stato deciso, cosa resta.
 - `MANUALE-SITO.md` contiene **dati dello studio e regole**. Se i due file si contraddicono, vale il manuale.
@@ -28,6 +28,8 @@
    - `artrosi-ginocchio-esercizio.html`
    - `dolore-cronico-tessuto-guarito.html`
    - `prestazioni.html`, `meteo_e_dolore.html`, `articolo5.html`, `dolore_non_passa_effetto_nocebo.html`
+
+**02/01/2027:** i tre articoli davano ancora 404. L'ultimo commit su `main` conteneva `[skip netlify]`, che dice a Netlify di non pubblicare: fatto un nuovo push senza quella scritta per far partire la pubblicazione.
 
 Dopo la verifica, aggiorna questa sezione.
 
